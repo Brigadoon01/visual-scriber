@@ -17,6 +17,8 @@ backend/.coverage
 backend/htmlcov/
 backend/*.db
 backend/*.sqlite3
+backend/bin/
+**/backend/bin/
 
 # Frontend
 frontend/node_modules/
