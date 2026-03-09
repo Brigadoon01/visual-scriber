@@ -1,0 +1,17 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+openai-whisper==20231117
+redis==5.0.6
+httpx==0.27.0
+aiofiles==23.2.1
+torch
+torchaudio
+transformers
+moondream
+Pillow
+einops
+# WhisperX dependencies
+git+https://github.com/m-bain/whisperx.git
+sentencepiece
+accelerate
